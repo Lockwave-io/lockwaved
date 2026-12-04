@@ -3,7 +3,7 @@ module github.com/lockwave-io/daemon
 go 1.25.0
 
 require (
-	github.com/sirupsen/logrus v1.9.4
+	github.com/sirupsen/logrus v1.10.2
 	github.com/urfave/cli/v3 v3.9.0
 	golang.org/x/crypto v0.52.0
 	gopkg.in/lumberjack.v2 v2.0.0
